@@ -1,0 +1,7 @@
+requests
+nltk
+scikit-learn
+numpy
+matplotlib
+torch
+transformers
