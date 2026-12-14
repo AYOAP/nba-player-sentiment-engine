@@ -6,6 +6,8 @@ A from-scratch NLP system that measures **public sentiment toward NBA players** 
 
 Built and hand-coded for an Applied AI (AI 102) course. No black-box "call an API and trust it" — every stage is implemented and evaluated.
 
+[Project walkthrough · Why I compared the models on the same NBA comments](https://austinparkerstevens.com/projects/nba-sentiment)
+
 ---
 
 ## What it does
